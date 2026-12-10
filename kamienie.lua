@@ -1,4 +1,4 @@
--- Arkadia: analizator kamieni v2
+-- Arkadia: Analizator kamieni v2.1
 -- Autor: felixd
 -- Dane punktowe pochodza z notatek graczy
 
@@ -184,7 +184,7 @@ K.db = {
   {"bursztyn",    11, 1, "bursztyn bursztyny bursztynow"},
   {"cyrkon",      11, 2, "cyrkon cyrkony cyrkonow"},
   {"cytryn",      11, 2, "cytryn cytryny cytrynow"},
-  {"rodochrozyt", 11, 2, "rodochrozyt rodochrozyty rodochrozytow rodochorzyt rodochorzyty rodochorzytow"},
+  {"rodochrozyt", 11, 2, "rodochrozyt rodochrozyty rodochrozytow"},
   {"heliodor",    11, 3, "heliodor heliodory heliodorow"}
 }
 
