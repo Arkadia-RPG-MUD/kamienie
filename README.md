@@ -1,113 +1,113 @@
-# Arkadia - Właściwości kamieni
+# 💎 Arkadia — Właściwości kamieni
 
-Skrypt pokazujący właściwości kamieni
+> Skrypt pokazujący właściwości i bonusy magiczne kamieni w świecie Arkadii.
 
-## KWAS
+---
 
-| Kamień      | Bonus |
-|-------------|-------|
-| Awenturyn   | +1    |
-| Serpentyn   | +1    |
-| Malachit    | +1    |
-| Diopsyd     | +2    |
-| Chryzopraz  | ?     |
-| Chryzoberyl | ?     |
-| Szmaragd    | ?     |
+## 🧪 KWAS
 
-## POWIETRZE
+| Kamień | Bonus |
+| :--- | :---: |
+| 🟢 Awenturyn | `+1` |
+| 🟢 Serpentyn | `+1` |
+| 🟢 Malachit | `+1` |
+| 🟩 **Diopsyd** | **`+2`** |
+| ⚪ Chryzopraz | *?* |
+| ⚪ Chryzoberyl | *?* |
+| ⚪ Szmaragd | *?* |
 
-| Kamień  | Bonus |
-|---------|-------|
-| Azuryt  | +1    |
-| Nefryt  | +1    |
-| Lazuryt | +1    |
-| Szafir  | +2    |
+## 💨 POWIETRZE
 
-## WODA
+| Kamień | Bonus |
+| :--- | :---: |
+| 🔵 Azuryt | `+1` |
+| 🔵 Nefryt | `+1` |
+| 🔵 Lazuryt | `+1` |
+| 🟦 **Szafir** | **`+2`** |
 
-| Kamień       | Bonus |
-|--------------|-------|
-| Perła        | +1    |
-| Iolit        | +1    |
-| Akwamaryn    | +2    |
-| Czarna perła | +2    |
+## 💧 WODA
 
-## OGIEŃ
+| Kamień | Bonus |
+| :--- | :---: |
+| ⚪ Perła | `+1` |
+| 🟣 Iolit | `+1` |
+| 💠 **Akwamaryn** | **`+2`** |
+| ⚫ **Czarna perła** | **`+2`** |
 
-| Kamień  | Bonus |
-|---------|-------|
-| Rodolit | +1    |
-| Agat    | +1    |
-| Rubin   | +2    |
-| Apatyt  | +2    |
-| Topaz   | ?     |
+## 🔥 OGIEŃ
 
-## ZIEMIA
+| Kamień | Bonus |
+| :--- | :---: |
+| 🔴 Rodolit | `+1` |
+| 🟠 Agat | `+1` |
+| 🟥 **Rubin** | **`+2`** |
+| 🟧 **Apatyt** | **`+2`** |
+| ⚪ Topaz | *?* |
 
-| Kamień         | Bonus |
-|----------------|-------|
-| Kwarc          | +0,5  |
-| Monacyt        | +1    |
-| Obsydian       | +1    |
-| Spinel         | +1    |
-| Kryształ górski| +1    |
-| Tytanit        | +2    |
+## 🪨 ZIEMIA
 
-## ELEKTRYCZNOŚĆ
+| Kamień | Bonus |
+| :--- | :---: |
+| ▫️ Kwarc | `+0,5` |
+| 🟤 Monacyt | `+1` |
+| ⚫ Obsydian | `+1` |
+| 🔴 Spinel | `+1` |
+| 🤍 Kryształ górski | `+1` |
+| 🟫 **Tytanit** | **`+2`** |
 
-| Kamień   | Bonus |
-|----------|-------|
-| Onyks    | ?     |
-| Turmalin | +2    |
-| Granat   | +2    |
+## ⚡ ELEKTRYCZNOŚĆ
 
-## ZIMNO
+| Kamień | Bonus |
+| :--- | :---: |
+| ⚪ Onyks | *?* |
+| 🟨 **Turmalin** | **`+2`** |
+| 🟥 **Granat** | **`+2`** |
 
-| Kamień   | Bonus |
-|----------|-------|
-| Almandyn | +1    |
-| Turkus   | +2    |
-| Zoisyt   | ?     |
+## ❄️ ZIMNO
 
-## MAGIA UMYSŁU
+| Kamień | Bonus |
+| :--- | :---: |
+| 🔴 Almandyn | `+1` |
+| 🩵 **Turkus** | **`+2`** |
+| ⚪ Zoisyt | *?* |
 
+## 🧠 MAGIA UMYSŁU
 
-| Kamień    | Bonus |
-|-----------|-------|
-| Fluoryt   | +1    |
-| Piryt     | +1    |
-| Ortoklaz  | +1    |
-| Biały opal| +1    |
-| Diament   | +2    |
+| Kamień | Bonus |
+| :--- | :---: |
+| 🟣 Fluoryt | `+1` |
+| 🟡 Piryt | `+1` |
+| 🟠 Ortoklaz | `+1` |
+| 🤍 Biały opal | `+1` |
+| 💎 **Diament** | **`+2`** |
 
-## CZYSTA MAGIA
+## ✨ CZYSTA MAGIA
 
-| Kamień      | Bonus |
-|-------------|-------|
-| Kyanit      | +1    |
-| Labrador    | +1    |
-| Ametyst     | +1    |
-| Aleksandryt | +1    |
-| Oliwin      | ?     |
+| Kamień | Bonus |
+| :--- | :---: |
+| 🔵 Kyanit | `+1` |
+| 🔘 Labrador | `+1` |
+| 🟣 Ametyst | `+1` |
+| 🟪 Aleksandryt | `+1` |
+| ⚪ Oliwin | *?* |
 
-## MAGIA ŚMIERCI
+## 💀 MAGIA ŚMIERCI
 
-| Kamień     | Bonus |
-|------------|-------|
-| Jaspis     | +1    |
-| Karneol    | +2    |
-| Gagat      | +2    |
-| Hematyt    | ?     |
-| Czarny opal| ?     |
+| Kamień | Bonus |
+| :--- | :---: |
+| 🟤 Jaspis | `+1` |
+| 🟥 **Karneol** | **`+2`** |
+| ⬛ **Gagat** | **`+2`** |
+| ⚪ Hematyt | *?* |
+| ⚪ Czarny opal | *?* |
 
-## MAGIA ŻYCIA
+## 🌿 MAGIA ŻYCIA
 
-
-| Kamień      | Bonus |
-|-------------|-------|
-| Celestyn    | +1    |
-| Bursztyn    | +1    |
-| Cyrkon      | +2    |
-| Cytryn      | +2    |
-| Rodochrozyt | +2    |
-| Heliodor    | +3    |
+| Kamień | Bonus |
+| :--- | :---: |
+| 🔵 Celestyn | `+1` |
+| 🟠 Bursztyn | `+1` |
+| 💠 **Cyrkon** | **`+2`** |
+| 🟨 **Cytryn** | **`+2`** |
+| 🌸 **Rodochrozyt** | **`+2`** |
+| 🌟 **Heliodor** | **`+3`** |
